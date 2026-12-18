@@ -1,0 +1,11 @@
+# Veri dosyaları
+*.csv
+*.xlsx
+*.zip
+# Kaggle anahtarları
+kaggle.json
+.env
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
